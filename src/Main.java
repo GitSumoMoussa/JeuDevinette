@@ -52,7 +52,7 @@ public class Main {
         if (!gagne) {
             System.out.println("\n PERDU ! ");
             System.out.println("Tu as utilisé tous tes 10 essais.");
-            System.out.println("Le nombre secret était : " + nombreSecret);
+            System.out.println("Désolé le nombre secret était : " + nombreSecret);
             System.out.println("Tu as perdu !");
         }
 
